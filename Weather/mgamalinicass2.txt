@@ -1,0 +1,29 @@
+Name: wither.js
+Line: 2
+What went wrong: double quotation marks
+How I fixed it: single quotation marks lang par
+
+Name: wither.js
+Line: 14
+What went wrong: double quotation na naman?!?!
+How I fixed it: single quotation lang ulit hehehehe
+
+Name: wither.js
+Line: 17
+What went wrong: mali yung "templateEngine"
+How I fixed it: "getBaseHTML" yung nirename ko
+
+Name: server.js
+Line: 4
+What went wrong: weatherTemplate apparently causes confusion
+How I fixed it: ganun lang din sir, "getBaseHTML" yung nilabel ko hehehe
+
+Name: server.js
+Line: 6
+What went wrong: mali yung concantenation
+How I fixed it: simple comma lang hehehe
+
+Name: server.js
+Line: 27
+What went wrong: yung sa pag mamimili ng color, mali sya
+How I fixed it: simple-single-quotation lang, goods na

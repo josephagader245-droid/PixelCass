@@ -1,0 +1,29 @@
+Name: dasbore.js
+Line: 15
+What went wrong: "canvas.get2DContext"
+How I fixed it: "canvas.getContext('2d')" dapat
+
+Name: dasbore.js
+Line: 11
+What went wrong: nagkakaroon ng weird issues pag default width tsaka height
+How I fixed it: dinagdagan ko lang
+
+Name: dasbore.js
+Line: 2
+What went wrong: yung symbol dun
+How I fixed it: dat tama yung symbol, backtick dapat
+
+Name: apped.js
+Line: 22
+What went wrong: walang utf8 kaya nageerror
+How I fixed it: simple utf8 lang goods na
+
+Name: apped.js
+Line: 9
+What went wrong: nasa loob ng setInterval yung 2000
+How I fixed it: ilabas mo yung 2000
+
+Name: apped.js
+Line: 15
+What went wrong: clearTimeout
+How I fixed it: clearInterval pala

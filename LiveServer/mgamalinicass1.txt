@@ -1,0 +1,19 @@
+Name: app.js
+Line: 3
+What went wrong: yung directory ng getTemplate ('htmlhelper')
+How I fixed it: imbes na yon, "./htmlHelper" yung ginawa ko
+
+Name: htmlHelper.js
+Line: 12
+What went wrong: mali yung "getElementByClass"
+How I fixed it: getElementById dapat
+
+Name: app.js
+Line: 7
+What went wrong: mali yung "addListenerEvent"
+How I fixed it: "on" lang
+
+Name: htmlHelper.js
+Line: 17
+What went wrong: yung trigger mali
+How I fixed it: module.exports = getTemplate;
